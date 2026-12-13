@@ -1,0 +1,26 @@
+const paths={
+ home:"M3 10 12 3l9 7v9q0 2-2 2h-5v-7h-4v7H5q-2 0-2-2Z",
+ book:"M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15",
+ bolt:"M14 2 4 14h7l-1 8 10-13h-7Z",
+ star:"M12 2l3.2 6.4 7 1-5.1 5 1.2 7L12 18l-6.3 3.4 1.2-7-5.1-5 7-1Z",
+ user:"M8 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M4 21v-2a8 6 0 0 1 16 0v2Z",
+ search:"M17 17l5 5M3 10.5a7.5 7.5 0 1 0 15 0 7.5 7.5 0 1 0-15 0",
+ settings:"M9 3l.6-1h4.8l.6 2 2 .9 2-.5 2.5 4-1.6 1.8v3.6l1.6 1.8-2.5 4-2-.5-2 .9-.6 2H9.6L9 20l-2-.9-2 .5-2.5-4 1.6-1.8v-3.6L2.5 8.4l2.5-4 2 .5L9 4ZM8.5 12a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0",
+ calendar:"M3 7q0-2 2-2h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2ZM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5",
+ sun:"M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2",
+ arrow:"M4 12h16m-7-7 7 7-7 7", right:"M9 5l7 7-7 7",left:"M15 5l-7 7 7 7",
+ flame:"M12 22C3 22 1 12 7 7q0 4 2 4 4-4 2-10 9 5 9 13 0 8-8 8Z",
+ clock:"M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M12 6v6l4 2",
+ sound:"M3 9h4l5-4v14l-5-4H3Zm13-1q3 4 0 8m3-11q6 7 0 14",
+ chat:"M21 11a9 8 0 1 1-18 0 9 8 0 1 1 18 0M7 18l-2 4 8-3M8 11h.1m3.9 0h.1m3.9 0h.1",
+ mic:"M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-3 0h6",
+ review:"M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2",
+ check:"M4 13l5 5L20 6",x:"M5 5l14 14M5 19 19 5",
+ play:"M6 4q0-2 2-1l13 8q2 1 0 2L8 21q-2 1-2-1Z",
+ stack:"M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5",
+ flag:"M5 22V4q4-3 8 0t8 0v10q-4 3-8 0t-8 0",
+ medal:"M7 14l-2 8 7-3 7 3-2-8M5 9a7 7 0 1 0 14 0A7 7 0 1 0 5 9",
+ eye:"M2 12Q12-3 22 12 12 27 2 12ZM9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0",
+ pen:"M3 21l1-6L16 3q1-1 2 0l3 3q1 1 0 2L9 20ZM14 5l5 5"
+}
+export const icon=(name,size=20,fill=false)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill?'currentColor':'none'}" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[name]}"/></svg>`
